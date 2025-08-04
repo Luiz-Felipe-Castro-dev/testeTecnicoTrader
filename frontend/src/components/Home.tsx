@@ -32,7 +32,7 @@ function Home() {
       window.location.href = "/login";
       return;
     }
-    const res = await fetch(`${API_URL}/chatgpt`, { headers: { "authorization": token } })
+    const res = await fetch(`${API_URL}/chatgpt`, { method: "POST",headers: { "authorization": token } })
     if (res.ok) {
       const resJson = await res.json();
       const text = resJson.output[0].content[0].text;

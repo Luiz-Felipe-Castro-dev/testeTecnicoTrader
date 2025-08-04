@@ -1,7 +1,7 @@
 import { Router, RequestHandler } from "express";
 import OpenAI from "openai";
 
-const OPENAIKEY = process.env.SERVER_PORT;
+const OPENAIKEY = process.env.OPENAIKEY;
 const openai = new OpenAI({
     apiKey: OPENAIKEY
 });
